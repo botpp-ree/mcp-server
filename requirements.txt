@@ -1,0 +1,8 @@
+yfinance
+pandas
+SQLAlchemy
+python-dotenv
+fastapi
+uvicorn
+fastapi-mcp==0.4.0
+fastmcp
